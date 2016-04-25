@@ -1,7 +1,7 @@
 # Routes
 
 ### `/api/summoner/mastery-data/:region/:id`:
-```
+```coffee-script
 response = {
   success: Boolean
   championMastery: Object
