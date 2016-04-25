@@ -1,7 +1,7 @@
 # Routes
 
 ### `/api/summoner/mastery-data/:region/:id`:
-```json
+```js
 response = {
   success: Boolean,
   championMastery: Object,
