@@ -1,6 +1,6 @@
 # Routes
 
-### `/api/summoner/mastery-data/:region/:id`:
+### `/api/summoner/champion-mastery/:region/:id`:
 ```js
 response = {
   success: Boolean,
