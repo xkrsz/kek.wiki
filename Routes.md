@@ -1,5 +1,5 @@
 # Routes
-## API
+## API Routes
 ### `/api/summoner/champion-mastery/:region/:id`:
 ```js
 response = {
