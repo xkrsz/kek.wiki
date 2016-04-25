@@ -9,8 +9,8 @@ response = {
   updatedAt: Date
 }
 championMastery = {
-  totalPoints: Number      # Summed points earned with every champion played
-  rolesPoints: {           # Points earned playing each role (note that a champion can be assigned to multiple roles)
+  totalPoints: Number      // Summed points earned with every champion played
+  rolesPoints: {           // Points earned playing each role (note that a champion can be assigned to multiple roles)
     Assassin: Number,
     Fighter: Number,
     Mage: Number,
