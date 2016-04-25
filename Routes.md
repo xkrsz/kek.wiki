@@ -1,21 +1,21 @@
 # Routes
 
 ### `/api/summoner/mastery-data/:region/:id`:
-```coffee-script
+```json
 response = {
-  success: Boolean
-  championMastery: Object
-  createdAt: Date
+  success: Boolean,
+  championMastery: Object,
+  createdAt: Date,
   updatedAt: Date
 }
 championMastery = {
   totalPoints: Number      # Summed points earned with every champion played
   rolesPoints: {           # Points earned playing each role (note that a champion can be assigned to multiple roles)
-    Assassin: Number
-    Fighter: Number
-    Mage: Number
-    Marksman: Number
-    Support: Number
+    Assassin: Number,
+    Fighter: Number,
+    Mage: Number,
+    Marksman: Number,
+    Support: Number,
     Tank: Number
   }
   champions: [Object]
