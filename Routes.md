@@ -1,5 +1,5 @@
 # Routes
-
+## API
 ### `/api/summoner/champion-mastery/:region/:id`:
 ```js
 response = {
@@ -30,3 +30,8 @@ champions = [{
   championName: String
 }]
 ```
+
+## App routes
+### `/summoner/:region/:key`
+
+Summoner profile page showing all summoner data
