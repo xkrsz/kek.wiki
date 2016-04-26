@@ -1,36 +1,63 @@
 # Routes
 ## API Routes
-### `/api/summoner/champion-mastery/:region/:id`:
+
+### `/api/summoner/overview/:region/:id`
+
+Returns `JSON` response:
 ```js
-response = {
+{
   success: Boolean,
-  championMastery: Object,
-  createdAt: Date,
-  updatedAt: Date
+  roles: Object,       // Object of roles sorted from the most points
+  topChampions: Array  // Array of Objects containing 3 champions having the most points
 }
-championMastery = {
-  totalPoints: Number      // Summed points earned with every champion played
-  rolesPoints: {           // Points earned playing each role (note that a champion can be assigned to multiple roles)
-    Assassin: Number,
-    Fighter: Number,
-    Mage: Number,
-    Marksman: Number,
-    Support: Number,
-    Tank: Number
-  }
-  champions: [Object]
-champions = [{
-  championId: Number,
-  championLevel: Number,
-  championPoints: Number,
-  championPointsSinceLastLevel: Number,
-  championPointsUntilNextLevel: Number,
-  chestGranted: Boolean,
-  highestGrade: String,
-  championName: String
-}]
 ```
 
+Example:
+```js
+{
+  success: true,
+  roles: {
+    Marksman: 336254,
+    Fighter: 308985,
+    Assassin: 268420,
+    Mage: 231769,
+    Tank: 111008,
+    Support: 110863
+  },
+  topChampions: [
+    {
+      championId: 236,
+      championLevel: 5,
+      championPoints: 76739,
+      championPointsSinceLastLevel: 55139,
+      championPointsUntilNextLevel: 0,
+      chestGranted: true,
+      highestGrade: "S",
+      championName: "Lucian"
+    },
+    {
+      championId: 202,
+      championLevel: 5,
+      championPoints: 59971,
+      championPointsSinceLastLevel: 38371,
+      championPointsUntilNextLevel: 0,
+      chestGranted: true,
+      highestGrade: "S",
+      championName: "Jhin"
+    },
+    {
+      championId: 81,
+      championLevel: 5,
+      championPoints: 41501,
+      championPointsSinceLastLevel: 19901,
+      championPointsUntilNextLevel: 0,
+      chestGranted: true,
+      highestGrade: "S+",
+      championName: "Ezreal"
+    }
+  ]
+}
+```
 ## App routes
 ### `/summoner/:region/:key`
 
