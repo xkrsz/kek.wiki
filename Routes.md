@@ -63,7 +63,19 @@ Example:
 
 Note that `totalPoints` is different from a sum of points achieved with each role, since a champion may have multiple roles.
 
+### `/api/summoner/champions/:region/:id`
+
+Returns `JSON` response:
+```js
+{
+  success: Boolean,
+  champions: Array     // Array of objects containing champions played by the summoner and their mastery points, levels and so on
+}
+```
+
 ## App routes
 ### `/summoner/:region/:key`
+
+### `/ranking`
 
 Summoner profile page showing all summoner data
