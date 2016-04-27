@@ -8,6 +8,7 @@ Returns `JSON` response:
 {
   success: Boolean,
   roles: Object,       // Object of roles sorted from the most points
+  totalPoints: Number, // summed points of all champions
   topChampions: Array  // Array of Objects containing 3 champions having the most points
 }
 ```
@@ -24,6 +25,7 @@ Example:
     Tank: 111008,
     Support: 110863
   },
+  totalPoints: 743098,
   topChampions: [
     {
       championId: 236,
@@ -58,6 +60,9 @@ Example:
   ]
 }
 ```
+
+Note that `totalPoints` is different from a sum of points achieved with each role, since a champion may have multiple roles.
+
 ## App routes
 ### `/summoner/:region/:key`
 
