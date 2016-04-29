@@ -81,13 +81,13 @@ champions: [{
     chestGranted: Boolean,
     highestGrade: String,
     championName: String,
-    games: Number,
-    kills: Number,
-    deaths: Number,
-    assists: Number,
-    kda: Number,
-    gold: Number,
-    minions: Number,
+    games: Number,                        // total games played
+    kills: Number,                        // average kills per game
+    deaths: Number,                       // average deaths per game
+    assists: Number,                      // average assists per game
+    kda: Number,                          // average kda
+    gold: Number,                         // average gold earned
+    minions: Number,                      // average minions killed
     winrate: Number
 }]
 ```
