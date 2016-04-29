@@ -73,6 +73,69 @@ Returns `JSON` response:
 }
 ```
 
+Example:
+
+```js
+{
+success: true,
+champions: [
+  {
+    championId: 236,
+    championLevel: 5,
+    championPoints: 76739,
+    championPointsSinceLastLevel: 55139,
+    championPointsUntilNextLevel: 0,
+    chestGranted: true,
+    highestGrade: "S",
+    championName: "Lucian",
+    games: 47,
+    kills: 11.4,
+    deaths: 9.06,
+    assists: 7.34,
+    kda: 2.07,
+    gold: 16153,
+    minions: 239,
+    winrate: 0.62
+  },
+  {
+    championId: 202,
+    championLevel: 5,
+    championPoints: 61769,
+    championPointsSinceLastLevel: 40169,
+    championPointsUntilNextLevel: 0,
+    chestGranted: true,
+    highestGrade: "S+",
+    championName: "Jhin",
+    games: 66,
+    kills: 11.64,
+    deaths: 8.18,
+    assists: 8.91,
+    kda: 2.51,
+    gold: 14057,
+    minions: 182,
+    winrate: 0.56
+  },
+  {
+    championId: 81,
+    championLevel: 5,
+    championPoints: 41501,
+    championPointsSinceLastLevel: 19901,
+    championPointsUntilNextLevel: 0,
+    chestGranted: true,
+    highestGrade: "S+",
+    championName: "Ezreal",
+    games: 13,
+    kills: 12.23,
+    deaths: 6.46,
+    assists: 6.54,
+    kda: 2.91,
+    gold: 13342,
+    minions: 172,
+    winrate: 0.46
+  }
+]
+```
+
 ## App routes
 ### `/summoner/:region/:key`
 
