@@ -71,6 +71,25 @@ Returns `JSON` response:
   success: Boolean,
   champions: Array     // Array of objects containing champions played by the summoner and their mastery points, levels and so on
 }
+
+champions: [{
+    championId: Number,
+    championLevel: Number,
+    championPoints: Number,
+    championPointsSinceLastLevel: Number,
+    championPointsUntilNextLevel: Number,
+    chestGranted: Boolean,
+    highestGrade: String,
+    championName: String,
+    games: Number,
+    kills: Number,
+    deaths: Number,
+    assists: Number,
+    kda: Number,
+    gold: Number,
+    minions: Number,
+    winrate: Number
+}]
 ```
 
 Example:
