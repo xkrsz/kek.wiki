@@ -155,6 +155,34 @@ champions: [
 ]
 ```
 
+### `/api/summoner/league/:region/:id`
+
+Returns JSON response:
+
+```js
+{
+  success: Boolean,
+  league: Object
+}
+```
+
+Example:
+
+```js
+{
+  success: true,
+  league: {
+    updatedAt: "2016-05-01T13:01:08.997Z",
+    losses: 167,
+    wins: 197,
+    leaguePoints: 35,
+    division: "V",
+    tier: "PLATINUM",
+    name: "Gangplank's Gladiators"
+}
+}
+```
+
 ## App routes
 ### `/summoner/:region/:key`
 
