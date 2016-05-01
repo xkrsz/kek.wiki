@@ -178,7 +178,8 @@ Example:
     leaguePoints: 35,
     division: "V",
     tier: "PLATINUM",
-    name: "Gangplank's Gladiators"
+    name: "Gangplank's Gladiators",
+    winrate: 0.54
 }
 }
 ```
