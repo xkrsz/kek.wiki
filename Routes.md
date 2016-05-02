@@ -185,7 +185,7 @@ Example:
 ```
 
 ###`/api/ranking/overall`
-Returns JSON response:
+Returns `summoners` Array containing summoners sorted from the most total points.
 
 ```js
 {
