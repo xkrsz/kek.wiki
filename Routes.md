@@ -184,6 +184,43 @@ Example:
 }
 ```
 
+###`/api/ranking/overall`
+Returns JSON response:
+
+```js
+{
+  success: Boolean,
+  summoners: Array
+}
+```
+
+Example:
+
+```js
+{
+  success: true,
+  summoners: [
+    {
+      name: "Kraszewski",
+      totalPoints: 800948,
+      role: "Marksman",
+      tier: "GOLD",
+      division: "I",
+      winrate: 0.51,
+      games: 338
+    },
+    {
+      name: "Op2 r",
+      totalPoints: 403691,
+      role: "Fighter",
+      tier: "GOLD",
+      division: "III",
+      winrate: 0.51,
+      games: 300
+    }
+  ]
+}
+```
 ## App routes
 ### `/summoner/:region/:key`
 
