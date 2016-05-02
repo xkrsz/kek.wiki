@@ -221,6 +221,18 @@ Example:
   ]
 }
 ```
+
+###`/api/home/total`
+
+Returns summed points of every saved summoner.
+
+```js
+{
+  success: Boolean,
+  total: Number
+}
+```
+
 ## App routes
 ### `/summoner/:region/:key`
 
