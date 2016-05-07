@@ -9,6 +9,8 @@ Returns `JSON` response:
   success: Boolean,
   roles: Object,       // Object of roles sorted from the most points
   totalPoints: Number, // summed points of all champions
+  rank: Number,
+  rankCount: Number,
   topChampions: Array  // Array of Objects containing 3 champions having the most points
 }
 ```
@@ -26,6 +28,8 @@ Example:
     Support: 110863
   },
   totalPoints: 743098,
+  rank: 81,
+  rankCount: 213245,
   topChampions: [
     {
       championId: 236,
